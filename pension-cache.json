@@ -5,63 +5,6 @@
   "wnBndNo": "2",
   "wnRnkVl": "980317",
   "bnsRnkVl": "023986",
-  "prizes": [
-    {
-      "rank": 1,
-      "store": 1,
-      "internet": 1,
-      "total": 2,
-      "totAmt": 3360000000
-    },
-    {
-      "rank": 2,
-      "store": 4,
-      "internet": 4,
-      "total": 8,
-      "totAmt": 960000000
-    },
-    {
-      "rank": 3,
-      "store": 43,
-      "internet": 35,
-      "total": 78,
-      "totAmt": 78000000
-    },
-    {
-      "rank": 4,
-      "store": 288,
-      "internet": 352,
-      "total": 640,
-      "totAmt": 64000000
-    },
-    {
-      "rank": 5,
-      "store": 3681,
-      "internet": 3262,
-      "total": 6943,
-      "totAmt": 347150000
-    },
-    {
-      "rank": 6,
-      "store": 34931,
-      "internet": 32277,
-      "total": 67208,
-      "totAmt": 336040000
-    },
-    {
-      "rank": 7,
-      "store": 343652,
-      "internet": 310263,
-      "total": 653915,
-      "totAmt": 653915000
-    },
-    {
-      "rank": 8,
-      "store": 5,
-      "internet": 5,
-      "total": 10,
-      "totAmt": 1200000000
-    }
-  ],
-  "_cachedAt": "2026-12-04T08:03:43Z"
+  "prizes": [],
+  "_cachedAt": "2026-12-04T08:07:18Z"
 }
