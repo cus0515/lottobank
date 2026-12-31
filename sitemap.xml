@@ -270,4 +270,10 @@
     <changefreq>never</changefreq>
     <priority>0.72</priority>
   </url>
+  <url>
+    <loc>https://lottobank.pages.dev/news/pension-348</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.72</priority>
+  </url>
 </urlset>
